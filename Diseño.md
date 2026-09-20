@@ -33,6 +33,12 @@ Datos hardcodeados:
 Se usa X = 3 como valor fijo. La regla es "más de X" → "más de 3".
 Esto significa que un equipo con exactamente 3 fallos NO es sospechoso.
 Solo equipos con 4 o más fallos son marcados como sospechosos.
+<img width="2689" height="3352" alt="Blank diagram" src="https://github.com/user-attachments/assets/7f063cc0-588c-4c24-917d-70bca1c5e559" />
 
    5. Diagrama de flujo
-https://lucid.app/lucidchart/c6ca9d37-ed2b-480d-bc8a-9a1edd3e56d9/edit?viewport_loc=-232%2C-1850%2C1325%2C541%2C0_0&invitationId=inv_f4bad1e6-4db4-49ab-8d8a-2bea23511811
+<img width="2689" height="3352" alt="Diagrama de Flujo" src="https://github.com/user-attachments/assets/77dfbca2-5c13-4b93-b8f6-68bb4c556bbb" />
+
+
+
+
+
