@@ -4,11 +4,11 @@ Registro de Tiempos
 
 | Fecha | Hora Inicio | Hora Fin | Actividad | Interrupciones | Tiempo Neto |
 |-------|-------------|----------|-----------|----------------|-------------|
-| 16/09/26 | 10:00 | 14:00 | Planificación y arreglos | 30 min | 210 min |
-| 17/09/26 | 09:00 | 12:00 | Inicio del main | 15 min | 105 min |
-| 17/09/26 | 12:00 | 15:00 | Funciones | 30 min | 150 min |
-| 18/09/26 | 09:00 | 11:00 | Terminar funciones y compilar | 30 min | 60 min |
-| 19/09/26 | 10:00 | 11:30 | Documentación | 15 min | 75 min |
+| 16/09/26 | 10:00 | 14:00 | Planificación y arreglos | 30 min | 240 min |
+| 17/09/26 | 09:00 | 12:00 | Inicio del main | 15 min | 120 min |
+| 17/09/26 | 12:00 | 15:00 | Funciones | 30 min | 180 min |
+| 18/09/26 | 09:00 | 11:00 | Terminar funciones y compilar | 30 min | 120 min |
+| 19/09/26 | 10:00 | 11:30 | Documentación | 15 min | 90 min |
 | 19/09/26 | 11:30 | 12:00 | Pruebas | 0 min | 30 min |
 
 Total real: 780 min
